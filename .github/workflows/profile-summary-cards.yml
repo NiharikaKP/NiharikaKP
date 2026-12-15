@@ -1,0 +1,26 @@
+name: Profile summary cards
+
+# Builds the stats cards for the profile README once a day and commits them
+# into profile-summary-card-output/. Replaces the github-readme-stats.vercel.app
+# images, whose public server is paused.
+
+on:
+  schedule:
+    - cron: "30 18 * * *" # every day at 00:00 IST
+  workflow_dispatch: # lets you run it by hand from the Actions tab
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          BRANCH_NAME: main
+          TIME_ZONE: Asia/Kolkata
+          THEME: github
