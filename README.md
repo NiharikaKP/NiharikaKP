@@ -3,16 +3,16 @@
   <b>Competitive programmer · Full-stack builder · Final-year B.Tech CSE @ JECRC University (2027)</b>
 </p>
 
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/niharikaasharma"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://codeforces.com/profile/NQueenX"><img src="https://img.shields.io/badge/Codeforces-NQueenX-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" /></a>
-  <a href="https://leetcode.com/u/niharikakp/"><img src="https://img.shields.io/badge/LeetCode-niharikakp-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
-  <a href="https://www.codechef.com/users/charm_jewel_54"><img src="https://img.shields.io/badge/CodeChef-charm__jewel__54-5B4638?style=for-the-badge&logo=codechef&logoColor=white" /></a>
-  <a href="https://atcoder.jp/users/niharikaKP"><img src="https://img.shields.io/badge/AtCoder-niharikaKP-222222?style=for-the-badge" /></a>
-  <a href="https://x.com/niharikakpc"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
+<a href="https://x.com/niharikakpc" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/twitter.svg" alt="niharikakpc" height="30" width="30" /></a> 
+<a href="https://www.linkedin.com/in/niharika-sharma-84307b24a/" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="niharika-sharma-84307b24a/" height="30" width="30" /></a> 
+<a href="http://discord.com/users/niharika0663_85890" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/discord.svg" alt="niharika0663_85890" height="40" width="30" /></a> 
 </p>
 
----
+<p align="center">
+<img src="https://github.com/NiharikaKP/assets/blob/main/study.gif?raw=true" alt="Study GIF">
+</p>
 
 ### 🏆 Highlights
 
